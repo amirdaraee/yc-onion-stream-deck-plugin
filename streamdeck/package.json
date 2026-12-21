@@ -28,10 +28,10 @@
     "@elgato/cli": "^1.10.7",
     "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.1.0",
-    "@rollup/plugin-typescript": "^12.4.0",
     "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
     "rollup": "^4.71.0",
-    "tslib": "^2.9.1",
+    "rollup-plugin-esbuild": "^6.2.1",
     "typescript": "^7.0.2"
   },
   "overrides": {

@@ -1,6 +1,6 @@
 import resolve from "@rollup/plugin-node-resolve";
 import commonjs from "@rollup/plugin-commonjs";
-import typescript from "@rollup/plugin-typescript";
+import esbuild from "rollup-plugin-esbuild";
 
 export default {
   input: "src/plugin.ts",
@@ -9,5 +9,5 @@ export default {
     format: "esm",
     sourcemap: true
   },
-  plugins: [resolve({ preferBuiltins: true }), commonjs(), typescript()]
+  plugins: [resolve({ preferBuiltins: true }), commonjs(), esbuild({ target: "node20" })]
 };
