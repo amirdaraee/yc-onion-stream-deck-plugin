@@ -22,7 +22,7 @@
     "release": "../scripts/build-plugin-release.sh"
   },
   "dependencies": {
-    "@elgato/streamdeck": "^3.0.6"
+    "@elgato/streamdeck": "^3.0.9"
   },
   "devDependencies": {
     "@elgato/cli": "^1.10.7",
