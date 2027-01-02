@@ -7,6 +7,10 @@ updates:
     groups:
       development-dependencies:
         dependency-type: development
+    ignore:
+      # rollup-plugin-esbuild 6.2.1 only accepts rollup 1 to 4. Remove this once it supports rollup 5.
+      - dependency-name: rollup
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
